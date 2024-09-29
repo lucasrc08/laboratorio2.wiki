@@ -10,7 +10,7 @@ Descripción de las instrucciones, objetivos y planteamiento general del laborat
 ## [Montaje de la Topologia](Montaje-de-la-Topologia)
 Guía para realizar la construcción paso a paso de la red propuesta y la configuración y conexión de todos los dispositivos involucrados.
 ## [Funcionamiento de la Topologia](Funcionamiento-de-la-Topologia)
-Evidencia de los resultados obtenidos y su funcionamiento para la topologia
+Documentacion y evidencia de los resultados obtenidos en la construccion y configuracion de la topologia de red
 ## [Resultado de la Practica](Resultado-de-la-Practica)
 Conclusion sobre los resultados obtenidos
 ## [Actas de Reunion](Actas-de-Reunion)
