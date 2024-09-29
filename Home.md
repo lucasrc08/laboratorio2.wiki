@@ -14,7 +14,7 @@ Evidencia de los resultados obtenidos y su funcionamiento para la topologia
 ## [Preguntas Formuladas](Preguntas-Formuladas)
 Doucmentacion y justificacion para cada seccion del procedimiento del laboratorio
 ## [Resultado de la Practica](Resultado-de-la-Practica)
-Documentacion y conclusion sobre los resultados obtenidos
+Conclusion sobre los resultados obtenidos
 ## [Actas de Reunion](Actas-de-Reunion)
 Esta sección contiene las actas de las reuniones del proyecto. A continuación, encontrará enlaces a cada acta.
 [Actas de Reunion](Actas-de-Reunion)
