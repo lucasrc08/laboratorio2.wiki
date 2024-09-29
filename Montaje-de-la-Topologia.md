@@ -8,3 +8,6 @@
 
 ![image](https://github.com/user-attachments/assets/3f92e1bb-6138-4d90-9cef-b94c221e7f32)
 
+**Paso a paso de la configuracion de la topologia:**
+
+1.
