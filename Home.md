@@ -11,8 +11,6 @@ Descripción de las instrucciones, objetivos y planteamiento general del laborat
 Guía para realizar la construcción paso a paso de la red propuesta y la configuración y conexión de todos los dispositivos involucrados.
 ## [Funcionamiento de la Topologia](Funcionamiento-de-la-Topologia)
 Evidencia de los resultados obtenidos y su funcionamiento para la topologia
-## [Preguntas Formuladas](Preguntas-Formuladas)
-Doucmentacion y justificacion para cada seccion del procedimiento del laboratorio
 ## [Resultado de la Practica](Resultado-de-la-Practica)
 Conclusion sobre los resultados obtenidos
 ## [Actas de Reunion](Actas-de-Reunion)
