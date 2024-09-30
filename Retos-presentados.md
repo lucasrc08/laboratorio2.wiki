@@ -1,1 +1,1 @@
-bbbb
+Como reto principal dentro de la elaboración del laboratorio fue al implementar el acceso a una página web personalizada para todos los usuarios de la red SOHO, se presentaron varias dificultades. La configuración del servidor web para aceptar conexiones HTTP en el puerto 80, también se presentó dificultad manejando el servidor por medio de DNS.
