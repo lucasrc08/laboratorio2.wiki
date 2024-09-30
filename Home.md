@@ -11,6 +11,8 @@ Descripción de las instrucciones, objetivos y planteamiento general del laborat
 Guía para realizar la construcción paso a paso de la red propuesta y la configuración y conexión de todos los dispositivos involucrados.
 ## [Funcionamiento de la Topologia](Funcionamiento-de-la-Topologia)
 Documentacion y evidencia de los resultados obtenidos en la construccion y configuracion de la topologia de red
+## [Retos Presentados](Retos-Presentados)
+Esta seccion contiene los retos que tuvimos para la construccion y configuracion de la topologia de red
 ## [Resultado de la Practica](Resultado-de-la-Practica)
 Conclusion sobre los resultados obtenidos
 ## [Actas de Reunion](Actas-de-Reunion)
