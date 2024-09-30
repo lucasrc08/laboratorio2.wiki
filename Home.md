@@ -1,4 +1,4 @@
-# Laboratorio # 1 ‐ Redes y comunicación de datos
+# Laboratorio # 2 ‐ Redes y comunicación de datos
 * Felipe Cepeda
 * Juan Peña
 * Lucas Reales
